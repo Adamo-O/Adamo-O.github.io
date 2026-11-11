@@ -18,8 +18,7 @@ thumbnailAlt: "Three-stage TAG-Nav overview showing offline app exploration, gra
 thumbnailCaption: "TAG-Nav explores apps offline, builds destination records, and retrieves them to guide GUI agents."
 thumbnailFrame: wide
 links:
-  # Camera-ready on arXiv (2026-10-15). Add the ACL Anthology entry once it publishes.
-  arxiv: https://arxiv.org/abs/2610.22672
+  paper: https://aclanthology.org/2026.findings-aacl.190/
 topics:
   - GUI Agents
 highlight: true

@@ -151,6 +151,7 @@ const publications = defineCollection({
           .object({
             pdf: z.string().optional(),
             arxiv: z.string().optional(),
+            paper: z.string().optional(),
             code: z.string().optional(),
             project: z.string().optional(),
             openreview: z.string().url().optional(),

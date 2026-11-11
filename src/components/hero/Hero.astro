@@ -49,7 +49,7 @@ const latestEyebrow = latest
     : `${latest.year} · ${statusPhrase(latest)}`
   : "";
 const latestHref =
-  latest?.links.arxiv ?? latest?.links.openreview ?? latest?.links.pdf ?? latest?.links.project;
+  latest?.links.paper ?? latest?.links.arxiv ?? latest?.links.openreview ?? latest?.links.pdf ?? latest?.links.project;
 
 /** One row of equal-weight pill chips, each with a text label (Adamo 2026-11-02):
     the CV is no longer a filled button, and on phones the chips wrap 3 + 2. Email is a mailto, so it takes no target/rel. Scholar
